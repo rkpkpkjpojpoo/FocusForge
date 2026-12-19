@@ -47,7 +47,7 @@ You need to have Node.js and npm installed.
 1. Clone this repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/rkpkpkjpojpoo/FocusForge/blob/main/src/
 ```
 
 2. Open the project folder:
