@@ -1,52 +1,101 @@
 # FocusForge ⚡
 
-**Your workspace for better focus, smarter planning and consistent progress.**
-
-FocusForge is a modern, open-source productivity application designed to
-help students, developers and professionals organize their tasks,
-manage their time and build better focus habits.
+**FocusForge** is a simple productivity dashboard built with React and Vite. It helps users organise their tasks, manage study or work sessions, and track their focus progress.
 
 ## ✨ Features
 
-- 📊 Productivity dashboard
-- ✅ Task management
-- ⏱️ Pomodoro focus timer
-- ☕ Short and long break timers
-- 📈 Daily task completion tracking
-- 💾 Automatic local data persistence
-- 🌙 Modern dark-themed interface
-- 📱 Responsive design for desktop and mobile
+- **Task Manager:** Add, complete, and delete tasks.
+- **Pomodoro Timer:** Switch between focus sessions, short breaks, and long breaks.
+- **Focus Tracking:** Track your completed focus time and sessions.
+- **Progress Dashboard:** View your productivity progress.
+- **Local Storage:** Your tasks and progress are saved in your browser.
+- **Responsive Design:** A clean interface designed for different screen sizes.
+- **Dark Theme:** A modern dark interface.
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies Used
 
 - React
-- Vite
 - JavaScript
+- Vite
 - CSS
-- Lucide React Icons
 - Browser Local Storage
 
-## 📸 Screenshots
+## 📁 Project Structure
 
-Add screenshots of your application here:
-
-- `screenshots/dashboard.png`
-- `screenshots/tasks.png`
-- `screenshots/timer.png`
+```text
+FocusForge/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── styles.css
+├── .gitignore
+├── index.html
+├── package.json
+├── LICENSE
+└── README.md
+```
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
-Install:
-
-- Node.js (18 or newer)
-- npm
-- Git
+You need to have Node.js and npm installed.
 
 ### Installation
 
-Clone the repository:
+1. Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/focusforge.git
+git clone YOUR_REPOSITORY_URL
+```
+
+2. Open the project folder:
+
+```bash
+cd FocusForge
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL shown in your terminal.
+
+## 📖 How to Use
+
+1. Open FocusForge in your browser.
+2. Add tasks using the task manager.
+3. Start a focus session using the Pomodoro timer.
+4. Take breaks when your timer finishes.
+5. Track your completed sessions and focus progress.
+
+## 💾 Data Storage
+
+FocusForge uses your browser's Local Storage to save tasks and productivity information. Data is stored locally in the browser rather than on a server.
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork this repository.
+2. Create a new branch.
+3. Make your changes.
+4. Submit a pull request describing your improvements.
+
+## 📄 License
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
+
+---
+
+**Made with ❤️ using React and JavaScript.**
+
